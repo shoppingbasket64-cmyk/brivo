@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>BRIVO</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f3f4f6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      background: white;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #2563eb;
+    }
+
+    .search-box {
+      margin: 10px;
+      background: white;
+      padding: 12px;
+      border-radius: 12px;
+    }
+
+    input {
+      width: 100%;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .title {
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 6px;
+      border-radius: 8px;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BRIVO</div>
+  <div>🛒 🔍</div>
+</header>
+
+<div class="search-box">
+  <input placeholder="ابحث عن منتج..." />
+</div>
+
+<div class="title">أحدث المنتجات</div>
+
+<div class="products">
+  <div class="card">
+    <p>أرز</p>
+    <p>25 جنيه</p>
+    <button>أضف للسلة</button>
+  </div>
+
+  <div class="card">
+    <p>زيت</p>
+    <p>50 جنيه</p>
+    <button>أضف للسلة</button>
+  </div>
+</div>
+
+</body>
+</html>
